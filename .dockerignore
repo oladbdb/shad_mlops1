@@ -1,0 +1,10 @@
+input/*.csv
+output/*.csv
+output/*.json
+output/*.png
+logs/*
+train_data/
+__pycache__/
+*.pyc
+.git/
+*.ipynb

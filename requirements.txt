@@ -1,0 +1,7 @@
+catboost==1.2.8
+geopy==2.4.1
+matplotlib==3.10.3
+numpy==2.2.6
+pandas==2.2.3
+scikit-learn==1.6.1
+watchdog==6.0.0
